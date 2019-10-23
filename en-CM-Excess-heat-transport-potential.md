@@ -1,4 +1,4 @@
-## Table of Contents
+favorable## Table of Contents
 
 * [Introduction](#introduction)
 * [Inputs and outputs](#inputs-and-outputs)
@@ -12,13 +12,15 @@
 
 ## Introduction
 
-This CM - EXCESS HEAT TRANSPORT POTENTIAL will help the user to identify integration potentials for excess heat in district heating networks. The potentials are based on the CM - DISTRICT HEATING POTENTIAL. This CM identifies areas with favourable conditions for district heating networks. The CM - EXCESS HEAT TRANSPORT POTENTIAL shows how much heat could be covered by industrial excess heat in these areas. However, this does not mean that a district heating network already exists in this region.
+This CM - EXCESS HEAT TRANSPORT POTENTIAL will help the user to identify integration potentials for excess heat in district heating networks. The potentials are based on the CM - DISTRICT HEATING POTENTIAL. This CM identifies areas with favorable conditions for district heating networks. The CM - EXCESS HEAT TRANSPORT POTENTIAL shows how much heat could be covered by industrial excess heat in these areas. However, this does not mean that a district heating network already exists in this region.
 
 The following data and methods are combined for the previous task.
 
 Data:
-* Heating requirements for nearby areas with favourable conditions for district heating networks, which are dissolved hourly (from the CM - DISTRICT HEATING POTENTIAL).
-* Data on excess heat quantities of industrial companies in the area, which are also resolved hourly (from the data set industrial database). 
+* Heating requirements for nearby areas with favorable conditions for district heating networks, which are dissolved hourly (from the CM - DISTRICT HEATING POTENTIAL).
+
+* Data on excess heat quantities of industrial companies in the area, which are also resolved hourly (from the data set industrial database).
+
 * Assumptions about costs of heat exchangers, pumps and pipelines as well as heat losses for district heating pipelines.
 
 Method (simplified):
@@ -26,12 +28,12 @@ Method (simplified):
 
 The aim of the method is to represent the largest possible excess heat flow with not too many and thus too long pipelines to the possible district heating users by generating networks with maximum flows. However, particularly inefficient transport lines (with low heat flows and thus high specific heat transport costs) are not considered in the final network. The threshold for the economic efficiency of individual transport lines can be specified by the user (cf. Transmission line threshold).
 
-The basic background of the approach is as follows: if there are only a few sources of excess heat, a single pipeline per source could always be taken into account for transporting the heat to a nearby area with favourable conditions for district heating. However, if there are several excess heat sources that are to flow into the same area, it would make sense to collect the heat and transport it to the area in a larger common pipeline. The approach with one pipe per source tends to overestimate the effort for the pipelines. 
+The basic background of the approach is as follows: if there are only a few sources of excess heat, a single pipeline per source could always be taken into account for transporting the heat to a nearby area with favorable conditions for district heating. However, if there are several excess heat sources that are to flow into the same area, it would make sense to collect the heat and transport it to the area in a larger common pipeline. The approach with one pipe per source tends to overestimate the effort for the pipelines.
 
 To counteract the above, the problem of pipeline planning was approximated by assuming a network flow problem. A heuristic is used to solve the problem, in which excess heat can be bundled and transported to the possible users. The concrete methodical design of the solution with the approach of the minimum span tree is described in the corresponding methodical part.
-The pipeline design determined in the previous context does not therefore represent a detailed planning or real route guidance, but is only used for the approximation of costs for the distribution of the excess heat quantities in the nearby areas with favourable conditions for district heating networks (see CM - DISTRICT HEATING POTENTIAL, keyword coherent areas). This approximation of costs thus refers to the entire network. 
+The pipeline design determined in the previous context does not therefore represent a detailed planning or real route guidance, but is only used for the approximation of costs for the distribution of the excess heat quantities in the nearby areas with favorable conditions for district heating networks (see CM - DISTRICT HEATING POTENTIAL, keyword coherent areas). This approximation of costs thus refers to the entire network.
 
-The results should then first be interpreted as follows: if the recorded excess heat quantities were to be transported together to the indicated nearby areas, then the costs for heat distribution could be in the order of magnitude as indicated by the tool (cf. Levelized cost of heat supply). As a rule, the values for the entire network are also a good starting indicator for individual pipelines. The purpose of the results is therefore to provide a project developer or planner with an order of magnitude for possible distribution costs. 
+The results should then first be interpreted as follows: if the recorded excess heat quantities were to be transported together to the indicated nearby areas, then the costs for heat distribution could be in the order of magnitude as indicated by the tool (cf. Levelized cost of heat supply). As a rule, the values for the entire network are also a good starting indicator for individual pipelines. The purpose of the results is therefore to provide a project developer or planner with an order of magnitude for possible distribution costs.
 
 
 ## Inputs and outputs
@@ -179,7 +181,7 @@ The excess heat, connected excess heat and used excess heat are the same as thei
 <img alt="" src="https://github.com/HotMaps/hotmaps_wiki/blob/master/Images/cm_excess_heat/network_cost_to_flow3.PNG"/>
 <figcaption><i>This graphic plots the costs of the network compared to the annual flow. The orange point represents the current network with its set transmission line threshold</i></figcaption></figure>
 
-The x-axis represents the annual flow and the y axis the necessary investment for the complete network. Note that the x-axis is not linear and may be confusing. Always check the actual values! The orange point represents the network at the currently set [transmission line threshold](https://github.com/HotMaps/hotmaps_wiki/wiki/en-CM-Excess-heat-transport-potential#provided-by-user). Deviations from the [investment needed](https://github.com/HotMaps/hotmaps_wiki/wiki/en-CM-Excess-heat-transport-potential#indicators) indicator are common since the graphic is generated at a lower accuracy because of computational complexity. The trend and course of the graph represent how the [transmission line threshold](https://github.com/HotMaps/hotmaps_wiki/wiki/en-CM-Excess-heat-transport-potential#provided-by-user) affects the network and can be really helpful. Especially in conjunction with the next [graphic](https://github.com/HotMaps/hotmaps_wiki/wiki/en-CM-Excess-heat-transport-potential#excess-heat-used-and-levelized-cost).
+The x-axis represents the annual flow and the y axis the necessary investment for the complete network. Note that the x-axis is not linear and may be confusing. Always check the actual values! The orange point represents the network at the currently set [transmission line threshold](https://github.com/HotMaps/hotmaps_wiki/wiki/en-CM-Excess-heat-transport-potential#provided-by-user). Deviations from the [investment needed](https://github.com/HotMaps/hotmaps_wiki/wiki/en-CM-Excess-heat-transport-potential#indicators) indicator are common since the graphic is generated at a lower accuracy because of computational complexity. The trend and course of the graph represent how the [transmission line threshold](https://github.com/HotMaps/hotmaps_wiki/wiki/en-CM-Excess-heat-transport-potential#provided-by-user) affects the network and can be really helpful. Especially in conjunction with the next [graphic](https://github.com/HotMaps/hotmaps_wiki/wiki/en-CM-Excess-heat-transport-potential#excess-heat-used-and-levelized-cost). In case of small networks this graphic might not display any useful information since the network is not complex enough for variations.
 
 ##### Excess heat used and levelized cost
 
@@ -187,7 +189,7 @@ The x-axis represents the annual flow and the y axis the necessary investment fo
 <img alt="" src="https://github.com/HotMaps/hotmaps_wiki/blob/master/Images/cm_excess_heat/normalized_cost3.PNG"/>
 <figcaption><i>This graphic plots levelized heating costs and the necessary transmission line threshold for a certain flow. The orange points represent the value with the currently set transmission line threshold</i></figcaption></figure>
 
-The x-axis represents the annual flow and the y axis both <span style="color:#3e95cd">levelized costs of heat</span> and the <span style="color:#32CD32">transmission line threshold</span>. The orange points represents the network at the currently set [transmission line threshold](https://github.com/HotMaps/hotmaps_wiki/wiki/en-CM-Excess-heat-transport-potential#provided-by-user). Since the transmission line threshold curve can scale a lot higher than the levelized costs it might be helpful to disable the view of the transmission line threshold curve like shown in the picture below.
+The x-axis represents the annual flow and the y axis both <span style="color:#3e95cd">levelized costs of heat</span> and the <span style="color:#32CD32">transmission line threshold</span>. The orange points represents the network at the currently set [transmission line threshold](https://github.com/HotMaps/hotmaps_wiki/wiki/en-CM-Excess-heat-transport-potential#provided-by-user). Since the transmission line threshold curve can scale a lot higher than the levelized costs it might be helpful to disable the view of the transmission line threshold curve like shown in the picture below. In case of small networks this graphic might not display any useful information since the network is not complex enough for variations.
 
 <figure>
 <img alt="" src="https://github.com/HotMaps/hotmaps_wiki/blob/master/Images/cm_excess_heat/levelized_cost_simp3.PNG"/>
@@ -422,7 +424,7 @@ Check "industrial sites" layer in user selection.
 
 #### Error: "No entry points in selected area."
 
-Contact CM developer.
+Check 
 
 #### Error: "No industrial sites in range."
 
@@ -431,6 +433,14 @@ Increase [search radius](https://github.com/HotMaps/hotmaps_wiki/wiki/en-CM-Exce
 #### Error: "No excess heat used."
 
 Increase [transmission line threshold](https://github.com/HotMaps/hotmaps_wiki/wiki/en-CM-Excess-heat-transport-potential#provided-by-user)
+
+#### Warning: "No industry profiles available for ..."
+
+Check country and subsector of uploaded industrial sites.
+
+#### Warning: "No residential heating profile available for "
+
+CM does not have access to residential heating profile data to be executed in this area.
 
 ## Sample run
 
