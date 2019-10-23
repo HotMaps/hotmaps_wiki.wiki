@@ -424,7 +424,7 @@ Check "industrial sites" layer in user selection.
 
 #### Error: "No entry points in selected area."
 
-Check [warning](https://github.com/HotMaps/hotmaps_wiki/wiki/en-CM-Excess-heat-transport-potential#warning-no-industry-profiles-available-for-).
+Check [warning](https://github.com/HotMaps/hotmaps_wiki/wiki/en-CM-Excess-heat-transport-potential#warning-no-residential-heating-profile-available-for-).
 
 #### Error: "No industrial sites in range."
 
