@@ -438,7 +438,7 @@ Increase [transmission line threshold](https://github.com/HotMaps/hotmaps_wiki/w
 
 Check country and subsector of uploaded industrial sites.
 
-#### Warning: "No residential heating profile available for "
+#### Warning: "No residential heating profile available for ..."
 
 CM does not have access to residential heating profile data to be executed in this area.
 
