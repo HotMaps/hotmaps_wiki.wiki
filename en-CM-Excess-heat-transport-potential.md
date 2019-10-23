@@ -12,7 +12,27 @@
 
 ## Introduction
 
-The use of excess heat for district heating.
+This CM - EXCESS HEAT TRANSPORT POTENTIAL will help the user to identify integration potentials for excess heat in district heating networks. The potentials are based on the CM - DISTRICT HEATING POTENTIAL. This CM identifies areas with favourable conditions for district heating networks. The CM - EXCESS HEAT TRANSPORT POTENTIAL shows how much heat could be covered by industrial excess heat in these areas. However, this does not mean that a district heating network already exists in this region.
+
+The following data and methods are combined for the previous task.
+
+Data:
+* Heating requirements for nearby areas with favourable conditions for district heating networks, which are dissolved hourly (from the CM - DISTRICT HEATING POTENTIAL).
+* Data on excess heat quantities of industrial companies in the area, which are also resolved hourly (from the data set industrial database). 
+* Assumptions about costs of heat exchangers, pumps and pipelines as well as heat losses for district heating pipelines.
+
+Method (simplified):
+* Pipeline design on the basis of a developed heuristic, which represents the problem of the design as a network flow problem.
+
+The aim of the method is to represent the largest possible excess heat flow with not too many and thus too long pipelines to the possible district heating users by generating networks with maximum flows. However, particularly inefficient transport lines (with low heat flows and thus high specific heat transport costs) are not considered in the final network. The threshold for the economic efficiency of individual transport lines can be specified by the user (cf. Transmission line threshold).
+
+The basic background of the approach is as follows: if there are only a few sources of excess heat, a single pipeline per source could always be taken into account for transporting the heat to a nearby area with favourable conditions for district heating. However, if there are several excess heat sources that are to flow into the same area, it would make sense to collect the heat and transport it to the area in a larger common pipeline. The approach with one pipe per source tends to overestimate the effort for the pipelines. 
+
+To counteract the above, the problem of pipeline planning was approximated by assuming a network flow problem. A heuristic is used to solve the problem, in which excess heat can be bundled and transported to the possible users. The concrete methodical design of the solution with the approach of the minimum span tree is described in the corresponding methodical part.
+The pipeline design determined in the previous context does not therefore represent a detailed planning or real route guidance, but is only used for the approximation of costs for the distribution of the excess heat quantities in the nearby areas with favourable conditions for district heating networks (see CM - DISTRICT HEATING POTENTIAL, keyword coherent areas). This approximation of costs thus refers to the entire network. 
+
+The results should then first be interpreted as follows: if the recorded excess heat quantities were to be transported together to the indicated nearby areas, then the costs for heat distribution could be in the order of magnitude as indicated by the tool (cf. Levelized cost of heat supply). As a rule, the values for the entire network are also a good starting indicator for individual pipelines. The purpose of the results is therefore to provide a project developer or planner with an order of magnitude for possible distribution costs. 
+
 
 ## Inputs and outputs
 
