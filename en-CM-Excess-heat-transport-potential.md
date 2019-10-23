@@ -1,4 +1,4 @@
-favorable## Table of Contents
+## Table of Contents
 
 * [Introduction](#introduction)
 * [Inputs and outputs](#inputs-and-outputs)
@@ -424,7 +424,7 @@ Check "industrial sites" layer in user selection.
 
 #### Error: "No entry points in selected area."
 
-Check 
+Check [warning](https://github.com/HotMaps/hotmaps_wiki/wiki/en-CM-Excess-heat-transport-potential#warning-no-industry-profiles-available-for-).
 
 #### Error: "No industrial sites in range."
 
