@@ -15,9 +15,9 @@
 
 ## Introduction
 
-It aims to compute the photovoltaic energy potential and the financial feasibility of a selected area by considering:
-- the installation of new PV systems on a percentage of building footprint
-- the financial feasibility of new plants
+It aims to compute the solar thermal and the photovoltaic energy potential and the financial feasibility of a selected area by considering:
+- the installation of new Solar thermal / PV systems on a percentage of the available areas (the default area are the building footprint)
+- assess the financial feasibility of new plants
 
 <code><ins>**[To Top](#table-of-contents)**</ins></code>
 
@@ -31,21 +31,20 @@ The input parameters and layers as well as output layers and parameters are as f
 
 * raster file:
      * mean yearly solar irradiation [kWh m^{-2}] 
-     * building footprint computed from the input raster file [-] 
-* fraction of buildings with solar panels } [-] 
+     * with the area available for the solar energy exploitation. The default raster use the building footprint raster file [m^{2}] 
+* percentage of available area that can be covered with solar panels [%] 
 * reference plant parameters:  
      * average installed peak power per plant [kW_p] 
-     * system efficiency [-] 
+     * system efficiency, value between 0 and 1 [-] 
      * the solar radiation at Standard Test Condition equal to 1 kW  m^{-2}
      * module efficiency at Standard Test Conditions [kW  m^{-2}]
-     * effective building roof utilization factor
 
 **Output layers and parameters are:**
 
 * the total cost of covering the selected area with PV panels [currency]
 * the total yearly energy production [MWh/year]
-* the Levelized Cost of Energy  [currency/kWh]
-* a raster file with the most suitable roofs for PV energy production
+* the Levelized Cost of Energy  [€/kWh]
+* a raster file with the most suitable areas for PV energy production
 
 <code><ins>**[To Top](#table-of-contents)**</ins></code>
 
