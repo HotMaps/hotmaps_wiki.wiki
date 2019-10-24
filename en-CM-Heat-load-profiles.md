@@ -75,7 +75,7 @@ Calculation of heat demand load profiles for selected regions.
 
 * Heat demand profiles
 
-  Graphic showing above listed indicators over the year.Details can be found [here](https://github.com/HotMaps/hotmaps_wiki/wiki/en-CM-Excess-heat-transport-potential#dh-potential-and-excess-heat)
+  Graphic showing above listed indicators over the year. Details can be found [here](https://github.com/HotMaps/hotmaps_wiki/wiki/en-CM-Heat-load-profiles#heat-demand-profiles)
 
 #### Examples of Graphics
 
@@ -85,6 +85,8 @@ Calculation of heat demand load profiles for selected regions.
 <img alt="" src="https://github.com/HotMaps/hotmaps_wiki/blob/master/Images/cm_load_profile/profile.PNG"/>
 <figcaption><i>Graphic showing the heat demand of the different sectors over the year.</i></figcaption>
 </figure>
+
+The x-axis represents time and the y-axis power. It can be helpful to hide certain sectors to better see others.
 
 ## Method
 ### Overview
