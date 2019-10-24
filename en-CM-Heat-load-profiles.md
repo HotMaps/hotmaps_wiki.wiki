@@ -1,5 +1,3 @@
-CM - Heat load profiles
-
 ## Table of Contents
 * [Introduction](#introduction)
 * [Inputs and outputs](#inputs-and-outputs)
