@@ -16,7 +16,7 @@
 
 ## Introduction
 
-The aim of the calculation module is to quickly obatin a new raster by scaling a raster density map by a user-chosen factor. It generate a new raster by multiplying each cells of the input raster by the given factor.
+The aim of the calculation module is to quickly obtain a new raster by scaling a raster density map by a user-chosen factor. It generate a new raster by multiplying each cells of the input raster by the given factor.
 
 <code><ins>**[To Top](#table-of-contents)**</ins></code>
 
@@ -35,7 +35,7 @@ The input parameters and layers as well as output layers and parameters are as f
 
 **Output layers and parameters are:**
 
-* An output rasetr (\*.tif), corresponding to the input scaled by the multiplication factor.
+* An output raster (\*.tif), corresponding to the input scaled by the multiplication factor.
 
 <code><ins>**[To Top](#table-of-contents)**</ins></code>
 
@@ -75,7 +75,7 @@ Thiery Bernhard, in Hotmaps-Wiki, https://github.com/HotMaps/hotmaps_wiki/wiki/e
 
 This page is written by Thierry Bernhard\*.
 
-This page was reviewed by Lesly Houndole\*.
+This page was reviewed by Lesly Houndole and Albain Dufils\*.
 
 \* [CREM](https://www.crem.ch/)
 
@@ -90,7 +90,7 @@ CH-1920 Martigny
 
 ## License
 
-Copyright © 2016-2019: Thierry Bernhard
+Copyright © 2016-2019: CREM
 
 Creative Commons Attribution 4.0 International License
 
