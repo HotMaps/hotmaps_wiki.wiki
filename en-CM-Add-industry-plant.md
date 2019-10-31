@@ -84,7 +84,7 @@ It is important to note that due to the underlying database only process heat an
 For the calculation of heat and cooling demand it is necessary to assume conversion efficiencies from final energy to heat and cooling. Since most of the heat applications are steam-based an efficiency of 90% is assumed. For cooling applications a temperature level weighted energy efficiency ratio (EER) is assumed: 
 
 | Temperature level | assumed EER (according to Forecast database) | 
-| --- |-------------|
+| --- |-------------:|
 | < -30°C  | 0.01   |
 | -30°C - 0°C  | 1.8   |
 | 0°C - 15°C & > 15°C  | 3.5   |
