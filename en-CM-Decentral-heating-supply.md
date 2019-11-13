@@ -197,12 +197,12 @@ formula:
 ## References
 
 ## How to cite
-Jeton Hasani in Hotmaps-Wiki, https://github.com/HotMaps/hotmaps_wiki/wiki/CM-Decentral-heating-costs (November 2019)
+ Hotmaps-Wiki, https://github.com/HotMaps/hotmaps_wiki/wiki/CM-Decentral-heating-costs (November 2019)
 
 <code><ins>**[To Top](#table-of-contents)**</ins></code>
 
 ## Authors and reviewers
-This page is written by Jeton Hasani\*.
+This page is written by \*.
 - [ ] This page was reviewed by Lukas Kranzl\*.
 
 \* [Energy Economics Group - TU Wien](https://eeg.tuwien.ac.at/)
@@ -216,7 +216,7 @@ Gusshausstrasse 27-29/370
 <code><ins>**[To Top](#table-of-contents)**</ins></code>
 
 ## License
-Copyright © 2016-2019: Jeton Hasani
+Copyright © 2016-2019: 
 
 Creative Commons Attribution 4.0 International License
 
