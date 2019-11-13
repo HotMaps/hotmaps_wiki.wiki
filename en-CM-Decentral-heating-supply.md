@@ -15,12 +15,11 @@
 
 ## Introduction
 
-This module calculates the heating costs to cover the demand of a building type
-with different heating technologies.
+This calclulation module calculates the levelized cost of heat (LCOH) for various technologies to supply a user definded building
 
 ![](https://github.com/HotMaps/hotmaps_wiki/blob/master/Images/cm_decentral_heating/new/1.png)
 
-The technologies are as follows:
+The technologies are for example as follows:
 
 * Heat pump air-to-air, air-to-water and Brine-to-water,
 * Electric heater,
