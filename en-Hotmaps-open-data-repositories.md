@@ -68,9 +68,9 @@ All the above-mentioned data sets are stored in Hotmaps data repositories on Git
 <code><ins>**[To Top](#table-of-contents)**</ins></code>
 
 ## Gross floor area density map
-* [Building gross floor area density map - **Residential**](https://gitlab.com/hotmaps/gfa_res_curr)
-* [Building gross floor area density map - **Non-Residential**](https://gitlab.com/hotmaps/gfa_nonres_curr)
-* [Building gross floor area density map - **Total**](https://gitlab.com/hotmaps/gfa_tot_curr)
+* [Building gross floor area density map - **Residential**](https://gitlab.com/hotmaps/gfa_res_curr_density)
+* [Building gross floor area density map - **Non-Residential**](https://gitlab.com/hotmaps/gfa_nonres_curr_density)
+* [Building gross floor area density map - **Total**](https://gitlab.com/hotmaps/gfa_tot_curr_density)
 
 <code><ins>**[To Top](#table-of-contents)**</ins></code>
 
