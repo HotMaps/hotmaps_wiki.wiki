@@ -17,7 +17,7 @@ This module provides the possibility to add additional industry sites with their
 
 ### Data input in Excel-tool by user
 
-Please download the provided Excel-tool here: xxx
+Please download the provided Excel-tool [HERE](https://github.com/HotMaps/add_industry_plant_cm/blob/master/HotMaps_CM_Add_industry_plant_V7.xlsx).
 
 The approach how to use the Excel-tool is illustrated in the figure below and described in more detail in the following sections.
 
