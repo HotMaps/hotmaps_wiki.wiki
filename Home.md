@@ -1,7 +1,7 @@
 <div style="background-color: #f59d9d; border: 1px solid #f57676">
 <h2>We're migrating!</h2>
 
-_Due to lack of nice support of multi-language wikis, we're migrating this wiki first to [wiki.hotmapsdev.hevs.ch](wiki.hotmapsdev.hevs.ch) and later to [wiki.hotmaps.eu](wiki.hotmaps.eu)! To any contributors, we kindly ask you to not perform any further changes in this wiki, as from now on, they will not be included in the new wiki. Please visit the new wiki and add your content there!_
+_Due to lack of nice support of multi-language wikis, we're migrating this wiki first to [wiki.hotmapsdev.hevs.ch](https://wiki.hotmapsdev.hevs.ch) and later to [wiki.hotmaps.eu](wiki.hotmaps.eu)! To any contributors, we kindly ask you to not perform any further changes in this wiki, as from now on, they will not be included in the new wiki. Please visit the new wiki and add your content there!_
 </div>
 
 # Hotmaps wiki
