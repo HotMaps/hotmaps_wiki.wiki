@@ -3,6 +3,6 @@
 
 **This Wiki will no longer be updated!**
 
-**Please visit our new Wiki platform: [wiki.hotmaps.hevs.ch](https://wiki.hotmaps.hevs.ch).**
+**Please visit our new Wiki platform with more functionalities for you: [wiki.hotmaps.hevs.ch](https://wiki.hotmaps.hevs.ch).**
 </div>
 
