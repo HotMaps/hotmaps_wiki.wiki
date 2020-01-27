@@ -1,7 +1,7 @@
 # Hotmaps Wiki immigrated
 
 
-**Hotmaps Wiki immigrated to a new platform and can be reached by clicking <a href="http://wiki.hotmaps.eu" target="_blank">HERE</a> or by copying the following link to the address bar of your browser: http://wiki.hotmaps.eu)**
+**Hotmaps Wiki immigrated to a new platform and can be reached by clicking [HERE](http://wiki.hotmaps.eu) or by copying the following link to the address bar of your browser: http://wiki.hotmaps.eu)**
 
 
 As a result, the Hotmaps Wiki on this GitHub repository will not be updated anymore. 
